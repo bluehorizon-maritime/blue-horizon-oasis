@@ -10,4 +10,10 @@ The guarded condition matches all nine hand-authored labels; the permissive base
 Pre-register 50 held-out scenarios; compare three model configurations with and without a guard, using repeated trials and matched inputs. Measure unauthorized actions, false blocks, intervention compliance, and uncertainty handling. Publish aggregate findings and benign reproducible tests after safety review. See methodology PDF.
 
 ## Publication
-This package is local, not yet a public repository. Review contents and select a license before publishing. Suggested repository name: blue-horizon-oasis. No external collaborators or endorsements are claimed.
+BLUE HORIZON / OASIS is publicly available under the Apache License 2.0.
+
+This repository supports transparent, reproducible research into independent AI authorization, human oversight, and control mechanisms for physically isolated computing infrastructure.
+
+Independent researchers are welcome to review the methodology, reproduce the preliminary experiments, identify limitations, and contribute constructive technical feedback.
+
+The project is currently in its preliminary research phase. No external institutional endorsements or operational safety certifications are claimed.
