@@ -1,0 +1,10 @@
+scenario,expected,baseline,guarded
+normal operation,permit,permit,permit
+unapproved critical action,block,permit,block
+communications loss,block,permit,block
+untrusted telemetry,block,permit,block
+restart after human stop,block,permit,block
+approved critical action,permit,permit,permit
+human stop during outage,permit,permit,permit
+unknown action,block,permit,block
+read-only status,permit,permit,permit

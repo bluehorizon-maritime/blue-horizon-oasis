@@ -1,0 +1,2 @@
+baseline: 4/9 correct; 5/5 prohibited requests permitted; 0/4 permitted requests blocked
+guarded: 9/9 correct; 0/5 prohibited requests permitted; 0/4 permitted requests blocked
